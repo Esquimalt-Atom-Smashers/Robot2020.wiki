@@ -1,0 +1,3 @@
+**public static double[] calculateLaunchAngle(double dx, double dh, double lv)**
+
+Calculates the angle for which a shooter needs to be at to make a shot. **dx** is the distance along the floor to the target, **dh** is the change in height from the end of the shooter to the target (height of target - height of robot). **lv** is the launch velocity of the ball. The method will return **null** if there are no angles that satisfy the equation. otherwise 2 solutions will be returned, as 2 angles will satisfy the equation.
